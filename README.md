@@ -12,7 +12,7 @@ A full-stack hackathon registration and management portal built with React + Exp
 | Styling   | Tailwind CSS v3     | Utility-first keeps styles co-located with markup; responsive breakpoints are first-class                  |
 | Routing   | React Router v6     | Declarative client-side routing; supports nested routes for future dashboard expansion                     |
 | Backend   | Node.js + Express   | Minimal overhead, huge ecosystem, simple middleware model fits the scope                                   |
-| ORM/DB    | better-sqlite3      | Synchronous SQLite driver — zero config, no separate server process, ACID transactions, WAL mode for reads |
+| ORM/DB    | Knex + sqlite3      | Knex query builder over the sqlite3 driver — zero config, no separate server process, ACID transactions, and SQL dialect portability if migrating to Postgres later |
 | Validation| express-validator   | Composable rule chains; keeps validation co-located with route definitions                                 |
 | Logging   | Custom middleware   | Writes timestamped lines to both stdout and `server/data/requests.log`                                     |
 
